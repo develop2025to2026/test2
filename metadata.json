@@ -1,0 +1,6 @@
+{
+  "name": "Ceylon Premium Tea",
+  "description": "High-converting premium single-page landing page for custom-blended Ceylon herbal teas and infusions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
